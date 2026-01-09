@@ -1,0 +1,93 @@
+C:\Users\Sergio\source\repos\Hito2IPO\Hito2IPO\bin\Debug\Hito2IPO.exe.config
+C:\Users\Sergio\source\repos\Hito2IPO\Hito2IPO\bin\Debug\Hito2IPO.exe
+C:\Users\Sergio\source\repos\Hito2IPO\Hito2IPO\bin\Debug\Hito2IPO.pdb
+C:\Users\Sergio\source\repos\Hito2IPO\Hito2IPO\obj\Debug\Hito2IPO.csproj.AssemblyReference.cache
+C:\Users\Sergio\source\repos\Hito2IPO\Hito2IPO\obj\Debug\MainWindow.baml
+C:\Users\Sergio\source\repos\Hito2IPO\Hito2IPO\obj\Debug\MainWindow.g.cs
+C:\Users\Sergio\source\repos\Hito2IPO\Hito2IPO\obj\Debug\App.g.cs
+C:\Users\Sergio\source\repos\Hito2IPO\Hito2IPO\obj\Debug\Hito2IPO_MarkupCompile.cache
+C:\Users\Sergio\source\repos\Hito2IPO\Hito2IPO\obj\Debug\Hito2IPO.g.resources
+C:\Users\Sergio\source\repos\Hito2IPO\Hito2IPO\obj\Debug\Hito2IPO.Properties.Resources.resources
+C:\Users\Sergio\source\repos\Hito2IPO\Hito2IPO\obj\Debug\Hito2IPO.csproj.GenerateResource.cache
+C:\Users\Sergio\source\repos\Hito2IPO\Hito2IPO\obj\Debug\Hito2IPO.csproj.CoreCompileInputs.cache
+C:\Users\Sergio\source\repos\Hito2IPO\Hito2IPO\obj\Debug\Hito2IPO.exe
+C:\Users\Sergio\source\repos\Hito2IPO\Hito2IPO\obj\Debug\Hito2IPO.pdb
+C:\Users\Sergio\source\repos\Hito2IPO\Hito2IPO\obj\Debug\VentanaPrincipal.g.cs
+C:\Users\Sergio\source\repos\Hito2IPO\Hito2IPO\obj\Debug\VentanaPrincipal.baml
+C:\Users\Sergio\source\repos\Hito2IPO\Hito2IPO\obj\Debug\VentanaFormulario.g.cs
+C:\Users\Sergio\source\repos\Hito2IPO\Hito2IPO\obj\Debug\VentanaFormulario.baml
+C:\Users\Sergio\source\repos\Hito2IPO\Hito2IPO\obj\Debug\Ajustes.baml
+C:\Users\Sergio\source\repos\Hito2IPO\Hito2IPO\obj\Debug\Perfil.baml
+C:\Users\Sergio\source\repos\Hito2IPO\Hito2IPO\obj\Debug\Ajustes.g.cs
+C:\Users\Sergio\source\repos\Hito2IPO\Hito2IPO\obj\Debug\Perfil.g.cs
+C:\Users\Sergio\source\repos\Hito2IPO\Hito2IPO\obj\Debug\App.baml
+C:\Users\Sergio\source\repos\Hito2IPO\Hito2IPO\obj\Debug\DarkTheme.baml
+C:\Users\Sergio\source\repos\Hito2IPO\Hito2IPO\obj\Debug\LightTheme.baml
+C:\Users\Sergio\source\repos\Hito2IPO\Hito2IPO\obj\Debug\VentanaEntrada.baml
+C:\Users\Sergio\source\repos\Hito2IPO\Hito2IPO\obj\Debug\VentanaEntrada.g.cs
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\bin\Debug\Hito2IPO.exe.config
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\bin\Debug\Hito2IPO.exe
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\bin\Debug\Hito2IPO.pdb
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\obj\Debug\Hito2IPO.csproj.AssemblyReference.cache
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\obj\Debug\Ajustes.baml
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\obj\Debug\DarkTheme.baml
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\obj\Debug\LightTheme.baml
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\obj\Debug\MainWindow.baml
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\obj\Debug\Perfil.baml
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\obj\Debug\VentanaEntrada.baml
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\obj\Debug\VentanaFormulario.baml
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\obj\Debug\VentanaPrincipal.baml
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\obj\Debug\App.baml
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\obj\Debug\Ajustes.g.cs
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\obj\Debug\MainWindow.g.cs
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\obj\Debug\Perfil.g.cs
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\obj\Debug\VentanaEntrada.g.cs
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\obj\Debug\VentanaFormulario.g.cs
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\obj\Debug\VentanaPrincipal.g.cs
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\obj\Debug\App.g.cs
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\obj\Debug\Hito2IPO_MarkupCompile.cache
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\obj\Debug\Hito2IPO.g.resources
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\obj\Debug\Hito2IPO.Properties.Resources.resources
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\obj\Debug\Hito2IPO.csproj.GenerateResource.cache
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\obj\Debug\Hito2IPO.csproj.CoreCompileInputs.cache
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\obj\Debug\Hito2IPO.exe
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\obj\Debug\Hito2IPO.pdb
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\obj\Debug\Artistas.baml
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\obj\Debug\Artistas.g.cs
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\obj\Debug\TextStyles.baml
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\obj\Debug\VentanaArtista.baml
+C:\Users\scarm\VS Hito2\Hito2IPO\Hito2IPO\obj\Debug\VentanaArtista.g.cs
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\bin\Debug\Hito2IPO.exe.config
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\bin\Debug\Hito2IPO.exe
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\bin\Debug\Hito2IPO.pdb
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\obj\Debug\Hito2IPO.csproj.AssemblyReference.cache
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\obj\Debug\Ajustes.baml
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\obj\Debug\DarkTheme.baml
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\obj\Debug\LightTheme.baml
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\obj\Debug\MainWindow.baml
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\obj\Debug\Artistas.baml
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\obj\Debug\Perfil.baml
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\obj\Debug\VentanaArtista.baml
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\obj\Debug\VentanaEntrada.baml
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\obj\Debug\VentanaFormulario.baml
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\obj\Debug\VentanaPrincipal.baml
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\obj\Debug\TextStyles.baml
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\obj\Debug\App.baml
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\obj\Debug\Ajustes.g.cs
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\obj\Debug\MainWindow.g.cs
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\obj\Debug\Artistas.g.cs
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\obj\Debug\Perfil.g.cs
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\obj\Debug\VentanaArtista.g.cs
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\obj\Debug\VentanaEntrada.g.cs
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\obj\Debug\VentanaFormulario.g.cs
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\obj\Debug\VentanaPrincipal.g.cs
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\obj\Debug\App.g.cs
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\obj\Debug\Hito2IPO_MarkupCompile.cache
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\obj\Debug\Hito2IPO.g.resources
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\obj\Debug\Hito2IPO.Properties.Resources.resources
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\obj\Debug\Hito2IPO.csproj.GenerateResource.cache
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\obj\Debug\Hito2IPO.csproj.CoreCompileInputs.cache
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\obj\Debug\Hito2IPO.exe
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\obj\Debug\Hito2IPO.pdb
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\obj\Debug\VentanaAyuda.g.cs
+C:\Users\Sergio\Desktop\Definitiva-Hito2IPO\Hito2IPO\obj\Debug\VentanaAyuda.baml

@@ -1,0 +1,22 @@
+﻿<Window x:Class="Hito2IPO.VentanaArtista"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Detalles del Artista" Height="188" Width="372"
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize"
+        WindowStyle="SingleBorderWindow"
+        Background="{DynamicResource BackgroundBrush}"
+        Foreground="{DynamicResource ForegroundBrush}">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <Image x:Name="imgFoto" Grid.Row="0" Height="150" Stretch="Uniform" Margin="0,0,210,10"/>
+        <TextBlock TextWrapping="Wrap" Foreground="{DynamicResource ForegroundBrush}" Margin="192,64,32,80">
+            <Hyperlink x:Name="hyperlinkPaginaWeb" NavigateUri="" RequestNavigate="Hyperlink_RequestNavigate" Foreground="{DynamicResource ForegroundBrush}">
+                Página Web del Artista
+            </Hyperlink>
+        </TextBlock>
+    </Grid>
+</Window>
